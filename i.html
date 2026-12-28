@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Invitasjoner og ønskelister som er delt med lenke (ourfamy.com/i#<kode>). Koden står etter #, så den sendes aldri til serveren som viser siden.
+<!-- Invitasjoner og ønskelister som er delt med lenke (evrydayapp.com/i#<kode>). Koden står etter #, så den sendes aldri til serveren som viser siden.
      Dataene kommer fra link_view, link_answer og link_claim (supabase/lenke/01-lenke.sql). Alt fra serveren settes inn som ren tekst. -->
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
@@ -107,7 +107,7 @@ footer nav{display:flex;gap:22px} footer nav a,footer nav button,footer .more{mi
     'Vis hva som er ledig': 'Show what is free', 'Ønsker mest': 'Most wanted', 'Jeg kjøper den': "I'm buying it", 'Til butikken': 'To the shop', 'Du kjøper denne': 'You are buying this', 'Angre': 'Undo', 'Noen andre kjøper denne': 'Someone else is buying this',
     'Overraskelsen er trygg': 'The surprise is safe', 'Ingen ser hvem som kjøper hva. Ombestemmer du deg, trykker du «Angre» på denne telefonen.': 'No one sees who is buying what. If you change your mind, press “Undo” on this phone.',
     'Lenken stenger {a}.': 'The link closes {a}.', 'Lista er tom ennå.': 'The list is still empty.', 'Noen andre var raskere. Lista er oppdatert.': 'Someone else was faster. The list is updated.', 'Ønsket er tatt bort fra lista.': 'The wish was removed from the list.',
-    'Et ønske du skulle kjøpe, er tatt bort': 'A wish you were buying was removed', 'Greit': 'OK', 'Laget med EvryDay': 'Made with EvryDay', 'Kalender, lister og beskjeder for hele familien.': 'Calendar, lists and messages for the whole family.', 'Kommer snart til iPhone og Android': 'Coming soon to iPhone and Android', 'Les om appen på ourfamy.com': 'Read about the app on ourfamy.com',
+    'Et ønske du skulle kjøpe, er tatt bort': 'A wish you were buying was removed', 'Greit': 'OK', 'Laget med EvryDay': 'Made with EvryDay', 'Kalender, lister og beskjeder for hele familien.': 'Calendar, lists and messages for the whole family.', 'Kommer snart til iPhone og Android': 'Coming soon to iPhone and Android', 'Les om appen på evrydayapp.com': 'Read about the app on evrydayapp.com',
     'Har dere EvryDay?': 'Do you have EvryDay?', 'Legg i EvryDay': 'Add to EvryDay', 'Åpner appen. Svaret ditt følger med.': 'Opens the app. Your answer comes along.', 'Bruker dere en annen kalender?': 'Do you use another calendar?',
     'Åpnet ikke appen seg? Se at du har den nyeste versjonen, og prøv igjen.': "Didn't the app open? Check that you have the latest version and try again.",
     'Last ned fra App Store': 'Download on the App Store', 'Tilgjengelig på Google Play': 'Get it on Google Play', 'Du trenger ikke appen for å svare.': "You don't need the app to answer.", 'Du trenger ikke appen for å bruke lista.': "You don't need the app to use the list.", 'Personvern': 'Privacy', 'Laster': 'Loading'
@@ -201,7 +201,7 @@ footer nav{display:flex;gap:22px} footer nav a,footer nav button,footer .more{mi
     return h('section', { class: 'app' },
       h('div', { class: 'made' }, logo(48), h('span', {}, h('b', {}, t('Laget med EvryDay')), h('span', { class: 'mu sm' }, t('Kalender, lister og beskjeder for hele familien.')))),
       IN_STORES ? h('div', { class: 'stores' }, badge('appstore', t('Last ned fra App Store'), 'https://apps.apple.com/app/id6846900641'), badge('googleplay', t('Tilgjengelig på Google Play'), 'https://play.google.com/store/apps/details?id=no.minfam.app'))
-        : h('div', {}, h('p', { class: 'soon' }, t('Kommer snart til iPhone og Android')), h('a', { class: 'more', href: lang === 'en' ? '/en' : '/' }, t('Les om appen på ourfamy.com'))),
+        : h('div', {}, h('p', { class: 'soon' }, t('Kommer snart til iPhone og Android')), h('a', { class: 'more', href: lang === 'en' ? '/en' : '/' }, t('Les om appen på evrydayapp.com'))),
       view && view.state === 'open' ? h('p', { class: 'mu sm' }, view.kind === 'wishlist' ? t('Du trenger ikke appen for å bruke lista.') : t('Du trenger ikke appen for å svare.')) : null);
   }
 
