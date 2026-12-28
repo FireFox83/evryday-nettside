@@ -8,13 +8,13 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self' https: data:; connect-src https://wvnvtecievgxxyghsibr.supabase.co; base-uri 'none'; form-action 'none'">
-<title>OurFamy</title>
+<title>EvryDay</title>
 <meta property="og:title" content="Du er invitert til en familie">
-<meta property="og:description" content="Åpne lenken for å bli med i OurFamy.">
-<meta property="og:site_name" content="OurFamy">
+<meta property="og:description" content="Åpne lenken for å bli med i EvryDay.">
+<meta property="og:site_name" content="EvryDay">
 <meta name="theme-color" content="#FBFAF7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#181611" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Crect width='1024' height='1024' rx='230' fill='%231E1A16'/%3E%3Cpath d='M302 452 L302 752 Q302 806 356 806 L668 806 Q722 806 722 752 L722 452' fill='none' stroke='%23F4BF3F' stroke-width='64' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M226 512 L512 262 L798 512' fill='none' stroke='%23F4BF3F' stroke-width='64' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M512 700 C 392 616 368 562 390 522 C 412 482 474 478 512 526 C 550 478 612 482 634 522 C 656 562 632 616 512 700 Z' fill='%23F8F5EE'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Crect width='1024' height='1024' rx='230' fill='%2348A0E0'/%3E%3Cg transform='translate(0 16)'%3E%3Cpath d='M512 214L784 440V740Q784 818 706 818H318Q240 818 240 740V440Z' fill='%23fff'/%3E%3Cpath d='M168 478L512 192L856 478' fill='none' stroke='%23F4BF3F' stroke-width='96' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='368' y='468' width='132' height='132' rx='26' fill='%23F9C846'/%3E%3Crect x='524' y='468' width='132' height='132' rx='26' fill='%23F9C846'/%3E%3Crect x='368' y='624' width='132' height='132' rx='26' fill='%23F9C846'/%3E%3Crect x='524' y='624' width='132' height='132' rx='26' fill='%231F5F94'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 @font-face{font-family:'Plus Jakarta Sans';font-weight:200 800;font-display:swap;src:url(/skrift/plus-jakarta-sans.woff2) format('woff2')}
 :root{color-scheme:light dark;--bg:#FBFAF7;--sf:#FFFFFF;--s2:#F2EEE8;--bd:#EEEAE3;--ln:#D3CBBF;--tx:#1E1A16;--mu:#6B645C;--pr:#1E1A16;--onpr:#FFFFFF;--gr:#1E7A4E;--ongr:#FFFFFF;--grs:#E7F5EE;--am:#7A4F00;--ams:#FFF1CC;--rd:#B23A4B;--rds:#FCE9EC;--bl:#2B6CA3;--bls:#E6F1FA;--pu:#503A9F;--pus:#EEEAFB;--er:#B3372B}
@@ -89,14 +89,14 @@ footer nav{display:flex;gap:22px} footer nav a,footer nav button,footer .more{mi
   var lang = store.get('lang');
   if (lang !== 'nb' && lang !== 'en') lang = [].concat(navigator.languages || navigator.language || '').some(function (l) { return /^(nb|nn|no|da|sv)(-|$)/i.test(l); }) ? 'nb' : 'en';
   var EN = {
-    '{a} har invitert deg': '{a} has invited you', 'Du er invitert': 'You are invited', 'Bli med hos {a} i OurFamy': 'Join {a} on OurFamy', 'Der kan dere skrive sammen og avtale henting og besøk.': 'There you can message each other and arrange pick-ups and visits.',
-    'Slik gjør du det': 'How to do it', 'Last ned OurFamy': 'Download OurFamy', 'Appen er gratis for deg.': 'The app is free for you.', 'Appen kommer snart til iPhone og Android. Har du den alt, går du rett til neste punkt.': 'The app is coming soon to iPhone and Android. If you already have it, go straight to the next step.',
-    'Kom tilbake hit': 'Come back here', 'Trykk på lenken i meldingen en gang til.': 'Tap the link in the message once more.', 'Åpne invitasjonen': 'Open the invitation', 'Trykk på knappen under.': 'Tap the button below.', 'Åpne i OurFamy': 'Open in OurFamy',
+    '{a} har invitert deg': '{a} has invited you', 'Du er invitert': 'You are invited', 'Bli med hos {a} i EvryDay': 'Join {a} on EvryDay', 'Der kan dere skrive sammen og avtale henting og besøk.': 'There you can message each other and arrange pick-ups and visits.',
+    'Slik gjør du det': 'How to do it', 'Last ned EvryDay': 'Download EvryDay', 'Appen er gratis for deg.': 'The app is free for you.', 'Appen kommer snart til iPhone og Android. Har du den alt, går du rett til neste punkt.': 'The app is coming soon to iPhone and Android. If you already have it, go straight to the next step.',
+    'Kom tilbake hit': 'Come back here', 'Trykk på lenken i meldingen en gang til.': 'Tap the link in the message once more.', 'Åpne invitasjonen': 'Open the invitation', 'Trykk på knappen under.': 'Tap the button below.', 'Åpne i EvryDay': 'Open in EvryDay',
     'Åpnet ikke appen seg? Se at den er lastet ned, og prøv igjen. Du kan også bruke koden.': "Didn't the app open? Check that it is downloaded and try again. You can also use the code.",
     'Virker ikke knappen?': "Button not working?", 'Velg «Jeg er besteforelder» i appen, og skriv inn koden:': 'Choose “I’m a grandparent” in the app and enter the code:', 'Er du ikke den som er invitert, kan du bare lukke siden. Lenken virker bare én gang.': 'If you are not the one invited, just close this page. The link only works once.',
     'Denne invitasjonen virker ikke lenger': 'This invitation no longer works', 'Den kan være brukt, eller for gammel. Er du alt med i familien, åpner du bare appen. Hvis ikke, be om en ny lenke.': 'It may have been used, or be too old. If you have already joined, just open the app. If not, ask for a new link.',
     'Fikk ikke hentet siden': "Couldn't load the page", 'Sjekk at du er på nett, og prøv igjen.': 'Check that you are online and try again.', 'Prøv igjen': 'Try again', 'Last ned fra App Store': 'Download on the App Store', 'Tilgjengelig på Google Play': 'Get it on Google Play',
-    'Laget med OurFamy': 'Made with OurFamy', 'Kalender, lister og beskjeder for hele familien.': 'Calendar, lists and messages for the whole family.', 'Personvern': 'Privacy', 'Laster': 'Loading'
+    'Laget med EvryDay': 'Made with EvryDay', 'Kalender, lister og beskjeder for hele familien.': 'Calendar, lists and messages for the whole family.', 'Personvern': 'Privacy', 'Laster': 'Loading'
   };
   function t(s, v) { s = (lang === 'en' && EN[s]) || s; return v ? s.replace(/\{(\w+)\}/g, function (_, k) { return v[k]; }) : s; }
 
@@ -110,10 +110,12 @@ footer nav{display:flex;gap:22px} footer nav a,footer nav button,footer .more{mi
   function svg(vb, size) { var s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', vb); s.setAttribute('width', size); s.setAttribute('height', size); s.setAttribute('aria-hidden', 'true'); return s; }
   function path(s, d, a) { var p = document.createElementNS('http://www.w3.org/2000/svg', 'path'), k; p.setAttribute('d', d); for (k in a) p.setAttribute(k, a[k]); s.append(p); return s; }
   function logo(size) {
-    var s = svg('0 0 1024 1024', size), y = { fill: 'none', stroke: '#F4BF3F', 'stroke-width': 64, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' };
-    path(s, 'M230 0h564a230 230 0 0 1 230 230v564a230 230 0 0 1-230 230H230A230 230 0 0 1 0 794V230A230 230 0 0 1 230 0z', { fill: '#1E1A16' });
-    path(s, 'M302 452 L302 752 Q302 806 356 806 L668 806 Q722 806 722 752 L722 452M226 512 L512 262 L798 512', y);
-    return path(s, 'M512 700 C 392 616 368 562 390 522 C 412 482 474 478 512 526 C 550 478 612 482 634 522 C 656 562 632 616 512 700 Z', { fill: '#F8F5EE' });
+    var s = svg('0 0 1024 1024', size);
+    path(s, 'M230 0h564a230 230 0 0 1 230 230v564a230 230 0 0 1-230 230H230A230 230 0 0 1 0 794V230A230 230 0 0 1 230 0z', { fill: '#48A0E0' });
+    path(s, 'M512 230L784 456V756Q784 834 706 834H318Q240 834 240 756V456Z', { fill: '#fff' });
+    path(s, 'M168 494L512 208L856 494', { fill: 'none', stroke: '#F4BF3F', 'stroke-width': 96, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+    path(s, 'M368 484h132v132H368zM524 484h132v132H524zM368 640h132v132H368z', { fill: '#F9C846' });
+    return path(s, 'M524 640h132v132H524z', { fill: '#1F5F94' });
   }
   function badge(file, name, url) { return h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, h('img', { src: '/merker/' + file + (lang === 'en' ? '-en' : '-no') + '.svg', alt: name })); }
   function step(n, title, sub, extra) { return h('li', { class: 'row', style: 'align-items:flex-start' }, h('span', { class: 'nr', 'aria-hidden': 'true' }, String(n)), h('div', { class: 'txt' }, h('b', {}, title), h('span', { class: 'sub' }, sub), extra)); }
@@ -122,7 +124,7 @@ footer nav{display:flex;gap:22px} footer nav a,footer nav button,footer .more{mi
   var token, view;
   function show(parts) {
     app.replaceChildren.apply(app, parts.concat(h('footer', {},
-      h('div', { class: 'app' }, h('div', { class: 'made' }, logo(48), h('span', {}, h('b', {}, t('Laget med OurFamy')), h('span', { class: 'mu sm' }, t('Kalender, lister og beskjeder for hele familien.'))))),
+      h('div', { class: 'app' }, h('div', { class: 'made' }, logo(48), h('span', {}, h('b', {}, t('Laget med EvryDay')), h('span', { class: 'mu sm' }, t('Kalender, lister og beskjeder for hele familien.'))))),
       h('nav', {}, h('a', { href: '/personvern' }, t('Personvern')), h('button', { type: 'button', lang: lang === 'en' ? 'nb' : 'en', on: function () { lang = lang === 'en' ? 'nb' : 'en'; store.set('lang', lang); render(); } }, lang === 'en' ? 'Norsk' : 'English')))));
     document.documentElement.lang = lang;
   }
@@ -133,13 +135,13 @@ footer nav{display:flex;gap:22px} footer nav a,footer nav button,footer .more{mi
     if (view.status !== 'ok') return plain(t('Denne invitasjonen virker ikke lenger'), t('Den kan være brukt, eller for gammel. Er du alt med i familien, åpner du bare appen. Hvis ikke, be om en ny lenke.'));
     var hint = h('p', { class: 'mu sm', role: 'status' });
     show([
-      h('section', { class: 'hero', style: 'background:var(--ams)' }, h('p', { class: 'over' }, view.from ? t('{a} har invitert deg', { a: view.from }) : t('Du er invitert')), h('h1', {}, t('Bli med hos {a} i OurFamy', { a: view.family })), h('p', {}, t('Der kan dere skrive sammen og avtale henting og besøk.'))),
+      h('section', { class: 'hero', style: 'background:var(--ams)' }, h('p', { class: 'over' }, view.from ? t('{a} har invitert deg', { a: view.from }) : t('Du er invitert')), h('h1', {}, t('Bli med hos {a} i EvryDay', { a: view.family })), h('p', {}, t('Der kan dere skrive sammen og avtale henting og besøk.'))),
       h('section', { class: 'stack' }, h('h2', {}, t('Slik gjør du det')), h('ol', { class: 'card' },
-        step(1, t('Last ned OurFamy'), IN_STORES ? t('Appen er gratis for deg.') : t('Appen kommer snart til iPhone og Android. Har du den alt, går du rett til neste punkt.'),
+        step(1, t('Last ned EvryDay'), IN_STORES ? t('Appen er gratis for deg.') : t('Appen kommer snart til iPhone og Android. Har du den alt, går du rett til neste punkt.'),
           IN_STORES ? h('div', { class: 'stores', style: 'margin-top:12px' }, badge('appstore', t('Last ned fra App Store'), 'https://apps.apple.com/app/id6846900641'), badge('googleplay', t('Tilgjengelig på Google Play'), 'https://play.google.com/store/apps/details?id=no.minfam.app')) : null),
         step(2, t('Kom tilbake hit'), t('Trykk på lenken i meldingen en gang til.')),
         step(3, t('Åpne invitasjonen'), t('Trykk på knappen under.'))),
-        h('a', { class: 'btn', href: 'minfam://slekt?t=' + token, on: function () { setTimeout(function () { if (!document.hidden) hint.textContent = t('Åpnet ikke appen seg? Se at den er lastet ned, og prøv igjen. Du kan også bruke koden.'); }, 2500); } }, t('Åpne i OurFamy')), hint),
+        h('a', { class: 'btn', href: 'minfam://slekt?t=' + token, on: function () { setTimeout(function () { if (!document.hidden) hint.textContent = t('Åpnet ikke appen seg? Se at den er lastet ned, og prøv igjen. Du kan også bruke koden.'); }, 2500); } }, t('Åpne i EvryDay')), hint),
       view.code ? h('section', { class: 'box' }, h('h2', {}, t('Virker ikke knappen?')), h('p', {}, t('Velg «Jeg er besteforelder» i appen, og skriv inn koden:')), h('p', { class: 'code' }, view.code.slice(0, 4) + ' ' + view.code.slice(4))) : '',
       h('p', { class: 'mu sm' }, t('Er du ikke den som er invitert, kan du bare lukke siden. Lenken virker bare én gang.'))
     ]);
