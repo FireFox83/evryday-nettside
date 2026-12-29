@@ -45,7 +45,11 @@ const features = tr([
   ['EvryDay AI','Sparkles','#2a2141','Én beskjed. Tre ting på plass.','Skriv det du vil huske, eller ta bilde av en invitasjon med EvryDay Scan. Du velger selv hvilke forslag som skal inn i kalenderen, oppgavene og handlelisten.','Stemmer dette?',[
     ['CalendarDays','purple','Piknik','Lørdag kl. 13:00'],
     ['CircleCheck','cyan','Pakke pledd','Lørdag kl. 12:00'],
-    ['ShoppingBasket','mint','Jordbær og saft','Handleliste']]]
+    ['ShoppingBasket','mint','Jordbær og saft','Handleliste']]],
+  ['Beredskap','ShieldCheck','#e0ebf5','Klar for en uke hjemme.','Se hvor mye mat og vann dere trenger, og finn veien til nærmeste tilfluktsrom. Med Pluss holder dere styr på lageret, lager en plan og får beskjed når noe bør brukes.','Dere klarer 5 av 7 døgn',[
+    ['Droplet','cyan','Vann','60 av 80 liter'],
+    ['Package','peach','Makrell i tomat','Bruk innen 12. juni'],
+    ['MapPin','mint','Nærmeste tilfluktsrom','650 meter unna']]]
 ])
 const groups = tr([
  ['Bare meg','UserRound','Din dag, på din måte.','Start med dine egne avtaler, oppgaver og måltider. Velg snarveiene du bruker mest. Hvis du vil dele med noen senere, beholder du det du har lagt inn.',['Dumbbell','Styrketrening kl. 16'],['Package','Hent pakken på vei hjem'],0],
@@ -74,10 +78,10 @@ function choices(id, items, render) {
 const selectFeature=choices('#features',features,i=>{
   const [,,color,title,text,heading,rows]=features[i]
   $('.feature').style.setProperty('--tint',color)
-  const ai=i===5, food=i===1||i===2
+  const ai=i===5, food=i===1||i===2, link=i===4?'#for-hvem':i===6?'#priser':''
   $('.feature').classList.toggle('ai',ai)
-  const action = tr(ai ? 'Prøv eksempelet' : food ? 'Prøv middagsdemoen' : i===4?'Se hvordan grupper fungerer':'Prøv EvryDay AI')
-  const control = i===4?`<a href="#for-hvem" class="link" data-group>${action} ${icon('ArrowRight')}</a>`:`<button class="link" data-demo="${food?'meal':'ai'}">${action} ${icon('ArrowRight')}</button>`
+  const action = tr(ai ? 'Prøv eksempelet' : food ? 'Prøv middagsdemoen' : i===4?'Se hvordan grupper fungerer':i===6?'Se hva som er gratis':'Prøv EvryDay AI')
+  const control = link?`<a href="${link}" class="link"${i===4?' data-group':''}>${action} ${icon('ArrowRight')}</a>`:`<button class="link" data-demo="${food?'meal':'ai'}">${action} ${icon('ArrowRight')}</button>`
   $('.feature').innerHTML=`<div class="appear"><h3>${title}</h3><p>${text}</p>${control}</div>
     <div class="preview appear">${ai?'<blockquote>'+(isEnglish?'“':'«')+tr('Piknik lørdag kl. 13. Minn meg på å pakke pledd kl. 12 og kjøp jordbær og saft.')+(isEnglish?'”':'»')+'</blockquote>':''}<b>${heading}</b>${rows.map(([name,tone,label,desc])=>`<div>${tile(name,tone)}<span>${label}<small>${desc}</small></span></div>`).join('')}</div>`
 })
@@ -89,8 +93,8 @@ const selectGroup=choices('#groups',groups,i=>{
 })
 
 const plans=tr([
-  ['Gratis',0,0,['Kalender og oppgaver','Middager og handlelister','Chat og grupper','Bli med i andres turplaner','5 forsøk med AI og 5 med Scan']],
-  ['Pluss',59,549,['Alt i Gratis','Felles kalender og lister i grupper','Oppgaver på rundgang','Henting og kjøring','Widgeter, nedtellinger og været','AI og Scan 10 ganger i måneden']],
+  ['Gratis',0,0,['Kalender og oppgaver','Middager og handlelister','Chat og grupper','Bli med i andres turplaner','Tilfluktsrom og farevarsler','5 forsøk med AI og 5 med Scan']],
+  ['Pluss',59,549,['Alt i Gratis','Felles kalender og lister i grupper','Oppgaver på rundgang','Henting og kjøring','Widgeter, nedtellinger og været','Beredskap: lageret, planen og varsler','AI og Scan 10 ganger i måneden']],
   ['Premium',99,849,['Alt i Pluss','Forslag til ukemeny, innkjøp og kjøring','Lag turplaner og del utgifter','Regningene på ett sted','Bestill varer hos Oda','Få beskjed når du må gå til bussen','AI og Scan opptil 300 ganger i måneden']]
 ])
 const kroner=n=>isEnglish?'NOK '+n:n+' kr'
@@ -110,6 +114,8 @@ const comparison = tr([
   ['Gruppechat','Ja','Ja','Ja'],
   ['Planlegging i grupper','Nei','Ja','Ja'],
   ['Været på forsiden','Nei','Ja','Ja'],
+  ['Tilfluktsrom og farevarsler','Ja','Ja','Ja'],
+  ['Beredskapslager og plan','Nei','Ja','Ja'],
   ['Økonomi med regninger','Nei','Nei','Ja'],
   ['Varsler om reiser','Nei','Nei','Ja'],
   ['Dele posisjon','Nei','Nei','Ja'],

@@ -383,6 +383,7 @@ blockquote{font-weight:600;background:#f0ebfd;color:#352850;padding:16px 18px;bo
 @media(max-width:530px){
  #features{display:grid;grid-template-columns:1fr 1fr}
  #features button{padding:12px 5px}
+ #features button:last-child{grid-column:1/-1}
  .ai .preview{font-size:14px}
  .preview blockquote{padding:12px}
 }
