@@ -95,7 +95,7 @@ const selectGroup=choices('#groups',groups,i=>{
 const plans=tr([
   ['Gratis',0,0,['Kalender og oppgaver','Middager og handlelister','Chat og grupper','Spill, læring og fargebøker','Bli med i andres turplaner','Tilfluktsrom og farevarsler','5 forsøk med AI og 5 med Scan']],
   ['Pluss',59,549,['Alt i Gratis','Felles kalender og lister i grupper','Oppgaver på rundgang','Henting og kjøring','Widgeter, nedtellinger og været','Beredskap: lageret, planen og varsler','AI og Scan 10 ganger i måneden']],
-  ['Premium',69,599,['Alt i Pluss','Forslag til ukemeny, innkjøp og kjøring','Lag turplaner og del utgifter','Regningene på ett sted','Matdagbok med uken samlet','Bestill varer hos Oda','Få beskjed når du må gå til bussen','AI og Scan opptil 300 ganger i måneden']]
+  ['Premium',69,599,['Alt i Pluss','Forslag til ukemeny, innkjøp og kjøring','Lag turplaner og del utgifter','Samvær mellom to hjem','Regningene på ett sted','Matdagbok med uken samlet','Bestill varer hos Oda','Få beskjed når du må gå til bussen','AI og Scan opptil 300 ganger i måneden']]
 ])
 const kroner=n=>isEnglish?'NOK '+n:n+' kr'
 choices('#period',null,annual=>{
