@@ -110,6 +110,7 @@ window.english = {
   'Kalender og oppgaver':'Calendar and tasks',
   'Middager og handlelister':'Dinners and shopping lists',
   'Chat og grupper':'Chat and groups',
+  'Spill, læring og fargebøker':'Games, learning and colouring books',
   'Bli med i andres turplaner':'Join other people’s trip plans',
   'Tilfluktsrom og farevarsler':'Shelters and warnings (Norway)',
   '5 forsøk med AI og 5 med Scan':'5 tries with AI and 5 with Scan',
