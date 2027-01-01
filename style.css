@@ -187,6 +187,21 @@ form a{text-decoration:underline}
 .checkrow[aria-pressed=true]{color:#56736c;text-decoration:line-through}
 .checkrow[aria-pressed=true] svg{color:#109767}
 #demo .back{margin:14px auto 0;font-size:15px;font-weight:650;gap:6px;min-height:38px}
+.places{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:left;margin-top:48px}
+.places article{border:1px solid #d8e1ed;border-radius:26px;overflow:hidden;background:white}
+.places img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.places article>div{padding:clamp(20px,2vw,32px)}
+.places h3{font-size:30px}
+.places small{display:block;margin-top:8px;font-size:16px;font-weight:700}
+.places p{margin-top:10px;color:var(--muted);font-size:17px}
+.colour{--tint:#eee9ff;margin-top:20px;min-height:0;padding-block:0;overflow:hidden}
+.colour>div:first-child{padding-block:48px}
+.colour ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:13px;font-weight:650}
+.colour li{display:flex;gap:11px;align-items:flex-start}
+.colour li svg{color:var(--blue);margin-top:2px}
+.screens{display:flex;gap:16px;align-self:end;height:440px;margin-top:48px}
+.screens img{width:calc(50% - 8px);height:auto;align-self:flex-start;border-radius:26px;box-shadow:0 0 0 7px #151619,0 18px 30px #123d6826}
+.screens img+img{margin-top:40px}
 @media(max-width:1150px){
  .wrap{width:88%}
  .hero{--size:1.035vw}
@@ -400,3 +415,6 @@ blockquote{font-weight:600;background:#f0ebfd;color:#352850;padding:16px 18px;bo
 /* «Good morning, Ida» er lengre enn den norske hilsenen og skal stå på én linje */
 :lang(en) .hello strong{white-space:nowrap;font-size:3.05cqw}
 @media(max-width:530px){:lang(en) .hello strong{font-size:3.4cqw}}
+
+@media(max-width:960px){.places{grid-template-columns:1fr;max-width:530px;margin-inline:auto}}
+@media(max-width:790px){.places article{display:block}.colour>div:first-child{padding-block:36px 0}.screens{margin-top:8px;height:330px}.screens img{border-radius:20px;box-shadow:0 0 0 5px #151619,0 18px 30px #123d6826}}
