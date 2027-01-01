@@ -162,7 +162,7 @@ details p{margin:0 0 24px}
 .end .landscape{background-size:100% auto}
 .end img{width:80px;margin-bottom:15px}
 .end button{margin:30px auto 0}
-footer{flex-wrap:wrap;gap:16px 32px;padding:42px 0;font-size:15px;font-weight:650}
+footer{flex-wrap:wrap;justify-content:flex-end;gap:16px 32px;padding:42px 0;font-size:15px;font-weight:650}
 footer .brand{margin-right:auto;font-size:27px}
 dialog{border:none;border-radius:30px;color:inherit;background:var(--paper);padding:42px;width:min(92%,470px);box-shadow:0 20px 100px #05193530;text-align:center;overscroll-behavior:contain}
 dialog[open]{animation:enter .3s var(--ease)}
@@ -269,7 +269,7 @@ form a{text-decoration:underline}
  #groups button{font-size:16px;gap:8px;padding:11px 14px;border-radius:26px}
  #groups svg:last-child{display:none}
  .end{padding-bottom:min(34vw,205px)}
- footer{flex-wrap:wrap;gap:16px}
+ footer{flex-wrap:wrap;justify-content:center;gap:16px}
  footer .brand{width:100%;margin:0}
 }
 @media(max-width:530px){
