@@ -95,13 +95,14 @@ const selectGroup=choices('#groups',groups,i=>{
 const plans=tr([
   ['Gratis',0,0,['Kalender og oppgaver','Middager og handlelister','Chat og grupper','Bli med i andres turplaner','Tilfluktsrom og farevarsler','5 forsøk med AI og 5 med Scan']],
   ['Pluss',59,549,['Alt i Gratis','Felles kalender og lister i grupper','Oppgaver på rundgang','Henting og kjøring','Widgeter, nedtellinger og været','Beredskap: lageret, planen og varsler','AI og Scan 10 ganger i måneden']],
-  ['Premium',99,849,['Alt i Pluss','Forslag til ukemeny, innkjøp og kjøring','Lag turplaner og del utgifter','Regningene på ett sted','Bestill varer hos Oda','Få beskjed når du må gå til bussen','AI og Scan opptil 300 ganger i måneden']]
+  ['Premium',69,599,['Alt i Pluss','Forslag til ukemeny, innkjøp og kjøring','Lag turplaner og del utgifter','Regningene på ett sted','Matdagbok med uken samlet','Bestill varer hos Oda','Få beskjed når du må gå til bussen','AI og Scan opptil 300 ganger i måneden']]
 ])
 const kroner=n=>isEnglish?'NOK '+n:n+' kr'
 choices('#period',null,annual=>{
   $('.plans').innerHTML=plans.map(([title,month,year,list],i)=>`<article>
     <h3>${title}</h3><div class="price">${kroner(annual?year:month)} <span>/ ${tr(annual?'år':'måned')}</span></div>
     <small>${i===0?tr('Ingen tidsbegrensning'):annual?(isEnglish?`Save ${kroner(month*12-year)} a year`:`Spar ${kroner(month*12-year)} i året`):tr(i===2?'Prøv gratis i 30 dager':'For alle i hjemmet')}</small>
+    ${i===2?`<p class="launch">${tr('Lanseringspris. Dere beholder den så lenge abonnementet løper.')}</p>`:''}
     <ul>${list.map(l=>`<li>${icon('Check')}${l}</li>`).join('')}</ul>
     <button class="primary" data-join>${tr('Få beskjed')} ${icon('ArrowUpRight')}</button></article>`).join('')
 })
@@ -117,6 +118,8 @@ const comparison = tr([
   ['Tilfluktsrom og farevarsler','Ja','Ja','Ja'],
   ['Beredskapslager og plan','Nei','Ja','Ja'],
   ['Økonomi med regninger','Nei','Nei','Ja'],
+  ['Matdagbok: bilde av maten','5 totalt','5 totalt','150 per måned'],
+  ['Matdagbok: uken samlet','Nei','Nei','Ja'],
   ['Varsler om reiser','Nei','Nei','Ja'],
   ['Dele posisjon','Nei','Nei','Ja'],
   ['Samvær mellom to hjem','Nei','Nei','Ja']

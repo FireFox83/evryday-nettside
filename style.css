@@ -134,7 +134,7 @@ h3{font-size:clamp(32px,3.2vw,48px);line-height:1.08}
 .sample{list-style:none;padding:0;margin:0 0 10px}
 .sample li{font-size:16px}
 #period{background:#ecf1f5;width:fit-content;border-radius:40px;padding:5px;gap:0}
-#period button{padding:10px 24px;border:0}
+#period button{padding:10px 24px;border:0;min-height:44px}
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:left}
 .plans article{border:1px solid #d8e1ed;border-radius:26px;padding:clamp(24px,2.5vw,44px);background:white;display:flex;flex-direction:column}
 .plans article:nth-child(2){background:#eaf4ff;border-color:#eaf4ff}
@@ -142,6 +142,7 @@ h3{font-size:clamp(32px,3.2vw,48px);line-height:1.08}
 .plans h3{font-size:30px}.price{font-size:48px;font-weight:800;letter-spacing:-.06em;line-height:1.2;margin-top:22px}
 .price span{font-size:16px;letter-spacing:-.025em;font-weight:550}
 .plans small{opacity:.86;display:block;margin-top:8px}
+.launch{font-size:16px;font-weight:650;line-height:1.4;margin:10px 0 0}
 .plans ul{list-style:none;display:grid;gap:13px;padding:25px 0 34px;border-top:1px solid #8198ab4a;margin:24px 0 0;letter-spacing:-.015em;font-size:16px}
 .plans li{justify-content:flex-start;align-items:flex-start;gap:11px}
 .plans li svg{color:var(--blue);margin-top:2px}
