@@ -79,6 +79,8 @@ Du kan også bruke «Kontakt oss» i appen (Innstillinger → Hjelp og om).</p>
 <tr><td>Reiser</td><td>Bare når en voksen søker etter en kollektivreise: søketeksten, stedene som velges (holdeplass eller koordinater), tidspunktet, valg av transport og språket i appen sendes gjennom serveren vår til Entur, som finner reisene. Vi sender ikke navn, konto, familie eller hvilken hendelse reisen gjelder, og Entur ser serverens IP-adresse, ikke telefonens. EvryDay lagrer ikke søkene. Vi lagrer bare en teller per bruker for hvor mange søk som er gjort, og når det sist ble søkt, for å hindre misbruk. Lagrer dere en reise, lagrer vi hvem som skal reise, hvem som planla den, stedene, tidene, hendelsen den hører til, billetten dere har merket selv, og når den som reiser er fremme. Reisen til et barn ser bare barnet og de voksne administrator har valgt for barnet. Med varsler på sjekker serveren vår avgangen hos Entur. Ser du etter bussen på kartet eller en ledig bysykkel, sendes bare avgangen eller stedet du har valgt. Du kan slå på «Meld meg fremme automatisk» for reisene dine. Da ser telefonen selv når du er ved målet, og sender oss bare hvilken reise det gjelder og klokkeslettet. Posisjonen forlater ikke telefonen, og ingen ser veien dit. Det er av fra start. For et barn slås det på av en voksen administrator har valgt for barnet, og barnet ser at det er på. Vi lagrer hvem som har slått det på, til det slås av. Velger du å åpne en reise i Entur, følger start, mål, tidspunkt og valg av transport med i lenken, og da gjelder Enturs egne vilkår.</td></tr>
 <tr><td>Været (Pluss)</td><td>Velger en voksen et sted for været, lagrer vi navnet på stedet og et omtrentlig punkt (rundt én kilometer) for familien, ikke hvem som valgte det. Varselet hentes av serveren vår for punktet og mellomlagres uten kobling til familien. Slår en voksen på «Følg meg», eller velger «Bruk der jeg er nå», sender telefonen det omtrentlige punktet der den er til serveren vår, bare mens appen er åpen. I Norge spør telefonen Kartverket om navnet på stedet. Med «Følg meg» lagrer vi ikke hvem punktet gjelder.</td></tr>
 <tr><td>Meldinger til oss</td><td>Det du sender via «Kontakt oss».</td></tr>
+<tr><td>E-post til oss</td><td>Skriver du til <a href="mailto:hey@evrydayapp.com">hey@evrydayapp.com</a>, får vi e-postadressen din, det du skriver og det du legger ved. Vi bruker det til å svare deg. Ikke send helseopplysninger eller bilder av barn hvis det ikke er nødvendig.</td></tr>
+<tr><td>Rapporterte meldinger og bilder</td><td>Rapporterer noen en melding i chatten, lagrer vi teksten slik den var, hvem som skrev den, hvem som rapporterte, og når. Vi lagrer også om det var et bilde med, men ikke selve bildet. For Dagens øyeblikk lagrer vi hvem som la ut bildet, og teksten. Vi bruker det til å vurdere saken. Vi kan slette innholdet eller stenge kontoen ute, og lagrer hva vi bestemte.</td></tr>
 <tr><td>Beskjed ved lansering</td><td>Bare hvis du melder deg på på nettsiden: e-postadressen din og datoen. Vi bruker den til å sende deg én e-post når EvryDay kan lastes ned, ikke til annet. For å stoppe misbruk teller vi påmeldinger med en kode laget av IP-adressen, men lagrer ikke selve IP-adressen i databasen.</td></tr>
 </table>
 
@@ -97,6 +99,7 @@ Du kan også bruke «Kontakt oss» i appen (Innstillinger → Hjelp og om).</p>
 <p><strong>Samvær:</strong> Bare de to foreldrene ser hele planen, forespørslene og meldingene. Barna ser sin egen plan og pakkelisten når planen gjelder. En ungdom ser også forespørsler hen har sendt selv. Utgifter og kvitteringer ser bare de to foreldrene. Lager du en plan bare for deg, ser den andre forelderen den ikke og får ikke varsel. Barna i familien din ser planen sin. Inviterer du den andre senere, og planen blir godtatt, ser dere begge den nye planen og pakkelistene. Enkeltdager du har endret i din egen plan, blir ikke delt. Andre voksne, for eksempel en samboer, ser ingenting før en av foreldrene gir lov, og da bare hvor barna er og når de byttes. Begge foreldrene ser hvem som har fått lov. Barnas oppgaver deles mellom hjemmene bare når begge foreldrene har godkjent det. Er et barn med i begge familiene, ser hver familie barnet på samme måte som andre i familien. En forelder kan stoppe delingen med en gang. Den andre får ikke varsel, men kan se i appen at planen ikke lenger er tilgjengelig.</p>
 <p><strong>Bare voksne:</strong> Voksne i koblede familier har et eget rom i samtalen. Barn og ungdom ser verken rommet eller meldingene der.</p>
 <p><strong>Lobbyen i EvryDay World:</strong> De voksne i familien ser hvem barnet har vært i lobbyen med, og hvor lenge. Den andre familien får ikke vite om et barn har sagt fra.</p>
+<p><strong>Rapporter:</strong> Den som driver EvryDay, kan lese en melding som er rapportert, og se hvem som skrev den. Det gjelder også meldinger i private samtaler, men bare den meldingen som er rapportert.</p>
 
 <h2>4. Kart og posisjon</h2>
 <p>Kart og posisjon er en del av EvryDay Pluss og er av til du selv tar det i bruk.</p>
@@ -118,6 +121,8 @@ Du kan også bruke «Kontakt oss» i appen (Innstillinger → Hjelp og om).</p>
 <tr><th>Leverandør</th><th>Oppgave</th><th>Hvor</th></tr>
 <tr><td>Supabase</td><td>Database, innlogging og lagring av bilder</td><td>EU (Irland)</td></tr>
 <tr><td>Resend</td><td>Sender e-post med innloggingskode</td><td>EU (Irland)</td></tr>
+<tr><td>ImprovMX</td><td>Videresender e-post du sender til hey@evrydayapp.com. Får e-posten mens den sendes videre, og har en logg med avsender, mottaker og emne i 7 dager</td><td>Frankrike og USA</td></tr>
+<tr><td>Google (Gmail)</td><td>Innboksen der vi leser og svarer på e-post til hey@evrydayapp.com</td><td>Kan behandles i USA</td></tr>
 <tr><td>Sentry</td><td>Feilrapporter når appen krasjer eller noe går galt, og målinger av hvor raskt appen svarer: hva som gikk galt, hvilken skjerm det skjedde på, telefonmodell og versjon. Vi fjerner navn, e-post og det du har skrevet eller trykket på, før rapporten sendes</td><td>EU (Tyskland)</td></tr>
 <tr><td>Expo, Apple og Google</td><td>Leverer push-varsler til telefonen (Google Firebase på Android)</td><td>USA</td></tr>
 <tr><td>Apple og Google</td><td>Innlogging, bare hvis du velger «Logg inn med Apple» eller «Logg inn med Google»</td><td>USA (egne vilkår)</td></tr>
@@ -148,6 +153,7 @@ Du kan også bruke «Kontakt oss» i appen (Innstillinger → Hjelp og om).</p>
 <tr><td>Barnas opplysninger</td><td>Berettiget interesse, se kapittel 9</td><td>Skriv til oss, eller fjern barnet fra familien</td></tr>
 <tr><td>Svar fra folk uten konto</td><td>Berettiget interesse</td><td>Endre svaret, eller skriv til oss</td></tr>
 <tr><td>Bruksstatistikk, feilsøking og sikkerhet</td><td>Berettiget interesse</td><td>Skriv til oss for å protestere</td></tr>
+<tr><td>Rapporterte meldinger og bilder</td><td>Berettiget interesse: å stoppe mobbing og misbruk</td><td>Skriv til oss for å protestere</td></tr>
 <tr><td>Beskjed ved lansering</td><td>Samtykke</td><td>Skriv til oss</td></tr>
 </table>
 <ul>
@@ -183,6 +189,9 @@ Du kan også bruke «Kontakt oss» i appen (Innstillinger → Hjelp og om).</p>
 <li>Reiser: søkene lagres ikke hos oss. Lagrede reiser slettes to dager etter reisen, eller når dere fjerner dem. Faste reiser lagres til dere fjerner dem. Telleren per bruker slettes senest med kontoen.</li>
 <li>Beskjed ved lansering: e-postadressen slettes når beskjeden er sendt, når du ber om det, og senest 12 måneder etter at du meldte deg på. Tellerne mot misbruk slettes etter noen timer.</li>
 <li>Push-logg: 30 dager. Bruksstatistikk og logg over kjøpshendelser: 400 dager.</li>
+<li>E-post til oss: så lenge vi trenger den for å svare deg og følge opp saken. Be oss gjerne slette den før.</li>
+<li>Rapporterte meldinger og bilder: saken med teksten slettes 90 dager etter at vi har avgjort den, og senest etter 12 måneder. Den slettes også når den som skrev meldingen, sletter kontoen. Hvem som rapporterte, står i saken til den slettes.</li>
+<li>Tellere for bruk av KI: 13 måneder. Invitasjoner til familien og forespørsler om å bli med: 30 dager etter at de er brukt, avgjort eller gått ut. E-postadresser som ikke tar imot e-post fra oss: 12 måneder. Har du meldt e-posten vår som søppelpost, husker vi det så lenge adressen har en konto.</li>
 <li>Sikkerhetskopier: Supabase tar en kopi av databasen hver dag, og kopiene slettes etter 7 dager. Det du sletter, er derfor borte også derfra etter omtrent en uke. Bilder og filer er ikke med i kopiene.</li>
 </ul>
 
@@ -264,6 +273,8 @@ You can also use “Contact us” in the app (Settings → Help and about).</p>
 <tr><td>Journeys</td><td>Only when an adult searches for public transport: the search text, the chosen places (stop or coordinates), the time, the transport choices and the app language are sent through our server to Entur, which finds the journeys. We do not send your name, account, family or which event the journey is for, and Entur sees our server's IP address, not your phone's. EvryDay does not store the searches. We only store a counter per user of how many searches have been made, and when the last one was, to prevent misuse. If you save a journey, we store who is travelling, who planned it, the places, the times, the event it belongs to, the ticket status you set yourselves and when the traveller arrived. Only the child and the adults the administrator has chosen for the child see a child's journey. With notifications on, our server checks the departure with Entur. When you look for the bus on the map or an available city bike, only the departure or the place you chose is sent. You can turn on “Mark me as arrived automatically” for your journeys. Your phone then notices when you are at the destination, and only sends us which journey it is and the time. The location never leaves the phone, and no one sees the way there. It is off from the start. For a child, it is turned on by an adult the administrator has chosen for the child, and the child sees that it is on. We store who turned it on until it is turned off. If you choose to open a journey in Entur, the start, destination, time and transport choices are included in the link, and Entur's own terms apply.</td></tr>
 <tr><td>Weather (Plus)</td><td>If an adult chooses a place for the weather, we store the name of the place and an approximate point (about one kilometre) for the family, not who chose it. Our server fetches the forecast for the point and caches it without any link to the family. If an adult turns on “Follow me” or chooses “Use where I am now”, the phone sends its approximate location to our server, only while the app is open. In Norway, the phone asks Kartverket for the name of the place. With “Follow me”, we do not store who the point belongs to.</td></tr>
 <tr><td>Messages to us</td><td>What you send via “Contact us”.</td></tr>
+<tr><td>Email to us</td><td>If you write to <a href="mailto:hey@evrydayapp.com">hey@evrydayapp.com</a>, we receive your email address, what you write and anything you attach. We use it to reply to you. Please do not send health information or pictures of children unless it is necessary.</td></tr>
+<tr><td>Reported messages and photos</td><td>If someone reports a chat message, we store the text as it was, who wrote it, who reported it, and when. We also store whether there was a photo, but not the photo itself. For Today’s moments we store who posted the photo, and the text. We use this to assess the case. We can delete the content or shut the account out, and we store what we decided.</td></tr>
 <tr><td>Launch notice</td><td>Only if you sign up on the website: your email address and the date. We use it to send you one email when EvryDay can be downloaded, and for nothing else. To stop misuse we count sign-ups with a code made from the IP address, but do not store the IP address itself in the database.</td></tr>
 </table>
 
@@ -282,6 +293,7 @@ You can also use “Contact us” in the app (Settings → Help and about).</p>
 <p><strong>Custody:</strong> Only the two parents see the whole plan, the requests and the messages. The children see their own plan and packing list while the plan applies. A teen also sees requests they have sent themselves. Only the two parents see expenses and receipts. If you make a plan just for yourself, the other parent does not see it and is not notified. The children in your family see their own plan. If you invite the other parent later and the plan is accepted, you both see the new plan and the packing lists. Single days you have changed in your own plan are not shared. Other adults, such as a new partner, see nothing until one of the parents allows it, and then only where the children are and when they switch. Both parents see who has been allowed. The children’s tasks are shared between the homes only when both parents have approved it. If a child is in both families, each family sees the child in the same way as others in the family. A parent can stop the sharing right away. The other parent is not notified, but can see in the app that the plan is no longer available.</p>
 <p><strong>Adults only:</strong> Adults in connected families have a separate room in the conversation. Children and teens see neither the room nor the messages in it.</p>
 <p><strong>The EvryDay World lobby:</strong> The adults in the family see who the child has been in the lobby with, and for how long. The other family is not told if a child has spoken up.</p>
+<p><strong>Reports:</strong> The person who runs EvryDay can read a message that has been reported, and see who wrote it. This includes messages in private conversations, but only the message that was reported.</p>
 
 <h2>4. Map and location</h2>
 <p>Map and location are part of EvryDay Plus and are off until you start using them yourself.</p>
@@ -302,6 +314,8 @@ You can also use “Contact us” in the app (Settings → Help and about).</p>
 <tr><th>Provider</th><th>Purpose</th><th>Where</th></tr>
 <tr><td>Supabase</td><td>Database, sign-in and photo storage</td><td>EU (Ireland)</td></tr>
 <tr><td>Resend</td><td>Sends sign-in code emails</td><td>EU (Ireland)</td></tr>
+<tr><td>ImprovMX</td><td>Forwards email you send to hey@evrydayapp.com. Receives the email while it is being forwarded, and keeps a log of sender, recipient and subject for 7 days</td><td>France and the USA</td></tr>
+<tr><td>Google (Gmail)</td><td>The inbox where we read and answer email to hey@evrydayapp.com</td><td>May be processed in the USA</td></tr>
 <tr><td>Sentry</td><td>Error reports when the app crashes or something goes wrong, and measurements of how quickly the app responds: what went wrong, which screen it happened on, phone model and version. We remove names, email and what you have typed or tapped before the report is sent</td><td>EU (Germany)</td></tr>
 <tr><td>Expo, Apple and Google</td><td>Deliver push notifications (Google Firebase on Android)</td><td>USA</td></tr>
 <tr><td>Apple and Google</td><td>Sign-in, only if you choose “Sign in with Apple” or “Sign in with Google”</td><td>USA (own terms)</td></tr>
@@ -332,6 +346,7 @@ You can also use “Contact us” in the app (Settings → Help and about).</p>
 <tr><td>Children’s information</td><td>Legitimate interest, see section 9</td><td>Write to us, or remove the child from the family</td></tr>
 <tr><td>Answers from people without an account</td><td>Legitimate interest</td><td>Change the answer, or write to us</td></tr>
 <tr><td>Usage statistics, troubleshooting and security</td><td>Legitimate interest</td><td>Write to us to object</td></tr>
+<tr><td>Reported messages and photos</td><td>Legitimate interest: stopping bullying and misuse</td><td>Write to us to object</td></tr>
 <tr><td>Launch notice</td><td>Consent</td><td>Write to us</td></tr>
 </table>
 <ul>
@@ -367,6 +382,9 @@ You can also use “Contact us” in the app (Settings → Help and about).</p>
 <li>Journeys: the searches are not stored by us. Saved journeys are deleted two days after the journey, or when you remove them. Recurring journeys are stored until you remove them. The counter per user is deleted with your account at the latest.</li>
 <li>Launch notice: your email address is deleted when the notice has been sent, when you ask us to, and at the latest 12 months after you signed up. The counters against misuse are deleted after a few hours.</li>
 <li>Push log: 30 days. Usage statistics and the purchase event log: 400 days.</li>
+<li>Email to us: for as long as we need it to reply and follow up. You can ask us to delete it sooner.</li>
+<li>Reported messages and photos: the case with the text is deleted 90 days after we have decided it, and after 12 months at the latest. It is also deleted when the person who wrote the message deletes their account. Who reported it stays in the case until the case is deleted.</li>
+<li>Counters for AI use: 13 months. Invitations to the family and requests to join: 30 days after they are used, decided or expired. Email addresses that do not accept email from us: 12 months. If you have marked our email as spam, we remember that for as long as the address has an account.</li>
 <li>Backups: Supabase makes a copy of the database every day, and the copies are deleted after 7 days. What you delete is therefore gone from there too after about a week. Photos and files are not part of the copies.</li>
 </ul>
 
